@@ -16,18 +16,22 @@ import OneWord from './components/one-word.vue'
 import Logo from './components/logo.vue'
 import LoginForm from './components/login-form.vue'
 import CopyRight from './components/copyright.vue'
+import ParticleBackground from './components/particle-background.vue'
 </script>
 
 <template>
-  <div class="h-full min-w-[380px] w-full flex items-center justify-center overflow-hidden border-1 bg-blue-950 lg:justify-between lg:bg-white">
-    <div class="relative hidden h-full w-10/12 md:hidden lg:flex">
+  <div class="h-full min-w-[380px] w-full flex items-center justify-center overflow-hidden border-1 bg-black lg:justify-between relative">
+    <!-- 粒子背景 -->
+    <ParticleBackground />
+    
+    <div class="relative hidden h-full w-10/12 md:hidden lg:flex z-10">
       <div class="gradient-rainbow" />
       <Dashed />
       <Light />
       <Slogan />
       <OneWord />
     </div>
-    <div class="login-form-container">
+    <div class="login-form-container z-10">
       <Logo />
       <LoginForm />
       <CopyRight />

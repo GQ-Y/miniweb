@@ -35,7 +35,7 @@
     @apply flex flex-col gap-y-1.5;
 
     & .mine-login-form-item-title {
-      @apply lg:text-gray-8 text-gray-1 text-sm;
+      @apply text-white text-sm font-medium;
     }
   }
 }

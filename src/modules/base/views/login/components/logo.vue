@@ -19,7 +19,7 @@ const appTitle = ref<string>(import.meta.env.VITE_APP_TITLE)
 
 <template>
   <div class="relative w-auto flex items-center gap-x-3">
-    <h3 class="text-4xl text-white tracking-[3px] lg:text-[#2d2d33ff] font-bold">
+    <h3 class="text-4xl text-white tracking-[3px] font-bold">
       {{ appTitle }}
     </h3>
     <div class="pure-tag bg-gradient-to-r from-blue-500 to-purple-600 text-white px-3 py-1 rounded-full text-sm">

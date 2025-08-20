@@ -80,7 +80,7 @@ async function submit() {
       </div>
       <m-input
         v-model="form.username"
-        class="!bg-white !text-black !ring-gray-2 !focus-ring-[rgb(var(--ui-primary))] !placeholder-stone-4 !w-full !min-w-80"
+        class="!bg-gray-800 !text-white !ring-gray-600 !focus-ring-blue-500 !placeholder-gray-400 !w-full !min-w-80 !border-gray-700"
         name="username"
         :placeholder="t('loginForm.usernamePlaceholder')"
         @blur="easyValidate"
@@ -92,7 +92,7 @@ async function submit() {
       </div>
       <m-input
         v-model="form.password"
-        class="!bg-white !text-black !ring-gray-2 !focus-ring-[rgb(var(--ui-primary))] !placeholder-stone-4 !w-full !min-w-80"
+        class="!bg-gray-800 !text-white !ring-gray-600 !focus-ring-blue-500 !placeholder-gray-400 !w-full !min-w-80 !border-gray-700"
         name="password"
         type="password"
         :placeholder="t('loginForm.passwordPlaceholder')"
@@ -105,7 +105,7 @@ async function submit() {
       </div>
       <m-input
         v-model="form.code"
-        class="!bg-white !text-black !ring-gray-2 !focus-ring-[rgb(var(--ui-primary))] !placeholder-stone-4 !w-full !min-w-80"
+        class="!bg-gray-800 !text-white !ring-gray-600 !focus-ring-blue-500 !placeholder-gray-400 !w-full !min-w-80 !border-gray-700"
         name="code"
         :placeholder="t('loginForm.codePlaceholder')"
         @blur="easyValidate"
@@ -120,7 +120,7 @@ async function submit() {
     <div class="mine-login-form-item mt-2">
       <m-button
         type="submit"
-        class="!bg-[rgb(var(--ui-primary))] !text-gray-1 !active-bg-[rgb(var(--ui-primary))] !hover-bg-[rgb(var(--ui-primary)/.75)]"
+        class="!bg-blue-600 !text-white !active-bg-blue-700 !hover-bg-blue-500 !border-blue-600"
         :class="{
           // 'py-3': userStore.getLanguage() === 'en',
           loading: isFormSubmit,
@@ -136,6 +136,6 @@ async function submit() {
 .loading {
   @apply cursor-wait;
 
-  background-color: rgb(var(--ui-primary) / 45%) !important;
+  background-color: rgb(59 130 246 / 45%) !important;
 }
 </style>
